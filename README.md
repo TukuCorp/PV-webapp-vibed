@@ -2,16 +2,11 @@
 
 Single-page rooftop solar calculator for Vietnam. Pick a site on the map, set system and tariff assumptions, and read NPV, payback, ROI and the cumulative cash-flow curve. All calculations run in the browser; there is no backend or saved state.
 
-```mermaid
-flowchart LR
-    Map["Map click<br/>latitude and longitude"] --> Yield["Yield heuristic<br/>south 1500, central 1350, north 1150 kWh/kWp"]
-    Yield --> Model["Yearly cash-flow model"]
-    Inputs["Capacity, capex, tariff,<br/>discount rate, lifespan,<br/>degradation, O and M"] --> Model
-    Model --> NPV["NPV"]
-    Model --> Pay["Payback year"]
-    Model --> ROI["ROI"]
-    Model --> Chart["Cumulative cash-flow chart"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/architecture-light.svg">
+  <img alt="Architecture diagram" src=".github/assets/architecture-light.svg">
+</picture>
 
 ## Model
 
